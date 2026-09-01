@@ -8,9 +8,14 @@ const FILES = [
     "./servicos.html",
     "./detalhes.html",
     "./perfil.html",
+
     "./css/style.css",
     "./js/script.js",
-    "./manifest.json"
+
+    "./manifest.json",
+
+    "./icons/icon-192.png",
+    "./icons/icon-512.png"
 
 ];
 

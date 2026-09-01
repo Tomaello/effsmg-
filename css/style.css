@@ -11,7 +11,7 @@ body {
         radial-gradient(circle at bottom right, #f85167e0, transparent 40%),
         #070711;
 
-    color: white;
+    color: rgb(241, 234, 234);
     min-height: 100vh;
 }
 
@@ -31,7 +31,7 @@ body {
 
     padding: 40px;
 
-    background: rgba(241, 232, 232, 0.884);
+    background: rgba(228, 126, 126, 0.884);
 
     border: 1px solid rgba(161, 18, 25, 0.753);
 
